@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Moon local workshop</title>
+<h1>Moon local workshop</h1>
+<form>
+  <label for="name">Workshop name</label>
+  <input id="name" name="name" required>
+  <button type="submit">Reserve practice seat</button>
+</form>
+<p role="status"></p>
+<script>
+  document.querySelector('form').addEventListener('submit', event => {
+    event.preventDefault();
+    document.querySelector('[role=status]').textContent =
+      'Practice reservation: ' + new FormData(event.target).get('name');
+  });
+</script>
+</html>

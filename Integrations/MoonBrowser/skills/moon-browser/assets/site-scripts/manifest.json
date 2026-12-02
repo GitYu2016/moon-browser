@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "taskProtocolVersion": 1,
+  "examples": {
+    "read-workshop": [
+      "read-workshop.mjs"
+    ],
+    "resume-reservation": [
+      "prepare-reservation.mjs",
+      "finish-reservation.mjs"
+    ],
+    "compare-pages": [
+      "compare-pages.mjs"
+    ]
+  },
+  "files": {
+    "compare-pages.mjs": "fb74416b96f64791978e0b4671afba02c1f154b72909463b2a9c72d95571cc72",
+    "finish-reservation.mjs": "0753ee3ea9fa2b7eb52b35cac550b14f9426d1ae51ee720d85459911aaefa755",
+    "fixture.html": "8819dcd2034f50050b30d2431e0d55af13d66984fd1976561440ad7d7f5cf906",
+    "prepare-reservation.mjs": "d45e0a3dcd6e5e943d813b939107cf0e24161ebc4cc6bb36ccf069c0fc36b3cc",
+    "read-workshop.mjs": "0f56df2757af485018e800b1066e16e94c9a317703fda24d2a815b9653d66bd5"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@moon/browser",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "moon": "./src/run.mjs" },
+  "exports": "./src/index.mjs",
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
