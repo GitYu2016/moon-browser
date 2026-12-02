@@ -47,4 +47,4 @@ npm test
 
 ## License
 
-The client source is distributed under the [MIT License](LICENSE).
+The client source in this repository is distributed under the [MIT License](LICENSE). The license permits commercial use and redistribution with the applicable copyright and permission notices included.
