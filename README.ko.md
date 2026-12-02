@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-로컬 스크립트나 MCP 클라이언트에서 macOS용 Moon을 제어할 수 있습니다. 처음 연결할 때는 Moon에서 승인이 필요합니다. 브라우저 권한과 프로필은 Moon이 관리합니다.
+로컬 스크립트나 MCP 클라이언트에서 macOS용 Moon을 제어할 수 있습니다. 처음 연결할 때는 Moon에서 승인이 필요합니다. 브라우저 권한과 프로필은 Moon이 관리합니다. Ocebase에서 개발했습니다.
 
 ![에이전트가 제어 중인 Moon의 Little Window. 푸른 빛과 점 격자가 겹쳐 보이며 하단에는 제어권을 되찾거나 작업을 종료하는 버튼이 있습니다](docs/images/little-window-agent-control.png)
 
@@ -47,4 +47,4 @@ npm test
 
 ## 라이선스
 
-클라이언트 소스 코드는 [MIT 라이선스](LICENSE)로 배포됩니다. 함께 제공되는 저작권 표기는 [제3자 라이선스 고지](licenses/third-party-MIT.txt)를 참고하세요.
+클라이언트 소스 코드는 [MIT 라이선스](LICENSE)로 배포됩니다.

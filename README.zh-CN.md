@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-通过本地脚本或 MCP 客户端操作 macOS 上的 Moon。客户端首次连接时需要在 Moon 中授权，浏览器权限和配置文件由 Moon 管理。
+通过本地脚本或 MCP 客户端操作 macOS 上的 Moon。客户端首次连接时需要在 Moon 中授权，浏览器权限和配置文件由 Moon 管理。 由 Ocebase 开发。
 
 ![Agent 正在控制 Moon 的 Little Window，页面叠加蓝色光场和点阵，底部有接管和终止任务按钮](docs/images/little-window-agent-control.png)
 
@@ -47,4 +47,4 @@ npm test
 
 ## 许可证
 
-客户端源码采用 [MIT 许可证](LICENSE)。随附的版权声明见[第三方声明](licenses/third-party-MIT.txt)。
+客户端源码采用 [MIT 许可证](LICENSE)。

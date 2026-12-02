@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Use Moon on macOS from a local script or an MCP client. Moon asks for approval on first connection and keeps control of browser permissions and profiles.
+Use Moon on macOS from a local script or an MCP client. Moon asks for approval on first connection and keeps control of browser permissions and profiles. Developed by Ocebase.
 
 ![A Moon Little Window under active agent control, with a blue light field, a dot grid, and Take Over and End Task buttons](docs/images/little-window-agent-control.png)
 
@@ -47,4 +47,4 @@ npm test
 
 ## License
 
-The client source is distributed under the [MIT License](LICENSE). See the [third-party notice](licenses/third-party-MIT.txt) for the accompanying copyright notice.
+The client source is distributed under the [MIT License](LICENSE).

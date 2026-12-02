@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-ローカルスクリプトや MCP クライアントから、macOS 上の Moon を操作できます。初回接続時は Moon で承認が必要です。ブラウザの権限とプロファイルは Moon が管理します。
+ローカルスクリプトや MCP クライアントから、macOS 上の Moon を操作できます。初回接続時は Moon で承認が必要です。ブラウザの権限とプロファイルは Moon が管理します。 開発元は Ocebase です。
 
 ![エージェントが操作中の Moon の Little Window。青い光とドットパターンが重なり、操作を引き継ぐボタンとタスクを終了するボタンが表示されています](docs/images/little-window-agent-control.png)
 
@@ -47,4 +47,4 @@ npm test
 
 ## ライセンス
 
-クライアントのソースコードは [MIT ライセンス](LICENSE)で配布されます。同梱の著作権表示は[サードパーティーのライセンス通知](licenses/third-party-MIT.txt)を参照してください。
+クライアントのソースコードは [MIT ライセンス](LICENSE)で配布されます。
